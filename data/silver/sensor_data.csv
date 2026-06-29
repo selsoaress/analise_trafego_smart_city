@@ -1,0 +1,51 @@
+,latitude,longitude,sensor_id,calibration_date,district,road_id,location_name
+0,-6.337762,106.853379,SEN-001,2023-12-13,Cakung,RD-0126,Jl. Sudirman - Bundaran HI
+1,-6.140999,106.792419,SEN-002,2023-10-29,Pluit,RD-0151,Jl. Thamrin - Monas
+2,-6.227011,106.738791,SEN-003,2024-03-10,Senayan,RD-0012,Jl. Gatot Subroto - Kuningan
+3,-6.186329,106.744133,SEN-004,2023-11-20,Pluit,RD-0087,Jl. Rasuna Said - Setiabudi
+4,-6.245345,106.974337,SEN-005,2024-01-08,Mangga Dua,RD-0143,Jl. HR Rasuna Said - Casablanca
+5,-6.23058,106.806626,SEN-006,2024-03-27,Sudirman,RD-0032,Jl. Satrio - Mega Kuningan
+6,-6.293613,106.7379,SEN-007,2023-10-12,PIK,RD-0140,Jl. Jend. Sudirman - Semanggi
+7,-6.200007,106.958717,SEN-008,2023-10-28,Pluit,RD-0108,Jl. Asia Afrika - Gelora Bung Karno
+8,-6.207188,106.700424,SEN-009,2024-01-09,Grogol,RD-0125,Jl. Jend. Gatot Subroto - Slipi
+9,-6.139249,106.791569,SEN-010,2023-12-05,Bekasi,RD-0014,Jl. MT Haryono - Cawang
+10,-6.141405,106.828384,SEN-011,2024-03-02,PIK,RD-0176,Jl. Casablanca - Kampung Melayu
+11,-6.328957,106.84183,SEN-012,2024-01-05,Cakung,RD-0108,Jl. Pemuda - Senen
+12,-6.171103,106.965013,SEN-013,2024-01-18,Menteng,RD-0028,Jl. Gajah Mada - Mangga Dua
+13,-6.331333,106.70249,SEN-014,2023-10-16,Bekasi,RD-0036,Jl. Hayam Wuruk - Harmoni
+14,-6.284764,106.859721,SEN-015,2024-01-06,Pluit,RD-0155,Jl. KS Tubun - Slipi
+15,-6.333568,106.748748,SEN-016,2023-12-12,Bekasi,RD-0176,Jl. Proklamasi - Menteng
+16,-6.130186,106.804042,SEN-017,2024-03-27,Kelapa Gading,RD-0037,Jl. Diponegoro - Cikini
+17,-6.184257,106.800143,SEN-018,2024-02-08,Bekasi,RD-0134,Jl. Raden Saleh - Salemba
+18,-6.152351,106.900746,SEN-019,2024-03-02,Pluit,RD-0064,Jl. Kramat Raya - Senen
+19,-6.119053,106.848036,SEN-020,2024-03-09,Cibubur,RD-0025,Jl. Raya Bogor - Cibubur
+20,-6.170331,106.995482,SEN-021,2024-02-08,Cibubur,RD-0143,Jl. TB Simatupang - Ciracas
+21,-6.200271,106.78597,SEN-022,2024-02-29,Depok,RD-0051,Jl. Pondok Indah - Pondok Pinang
+22,-6.318071,106.894674,SEN-023,2024-01-09,Cibubur,RD-0148,Jl. Fatmawati - Cipete
+23,-6.31895,106.813604,SEN-024,2024-01-16,Pluit,RD-0040,Jl. Raya Kebayoran - Blok M
+24,-6.226494,106.939068,SEN-025,2023-12-13,Depok,RD-0066,Jl. Metro Pondok Indah - Ciputat
+25,-6.173777,106.733769,SEN-026,2024-03-24,Sudirman,RD-0049,Jl. Ciledug - Tangerang
+26,-6.120973,106.847165,SEN-027,2023-10-13,Senen,RD-0143,Jl. Raya Meruya - Kembangan
+27,-6.112798,106.865693,SEN-028,2023-11-09,Kemang,RD-0155,Jl. Daan Mogot - Grogol
+28,-6.313178,106.772004,SEN-029,2024-01-14,Bekasi,RD-0119,Jl. Raya Kamal - Penjaringan
+29,-6.163235,106.816226,SEN-030,2024-02-12,Sunter,RD-0054,Jl. Pluit - Muara Karang
+30,-6.328025,106.77199,SEN-031,2024-01-23,Cakung,RD-0192,Jl. Pantai Indah Kapuk - PIK
+31,-6.274096,106.809074,SEN-032,2024-03-06,PIK,RD-0040,Jl. Boulevard Raya - Kelapa Gading
+32,-6.199113,106.782306,SEN-033,2024-03-03,Blok M,RD-0156,Jl. Kelapa Gading Boulevard
+33,-6.142652,106.706071,SEN-034,2023-11-20,Kuningan,RD-0104,Jl. Perintis Kemerdekaan - Cakung
+34,-6.204735,106.750524,SEN-035,2024-03-10,Cawang,RD-0111,Jl. I Gusti Ngurah Rai - Cilincing
+35,-6.22345,106.788278,SEN-036,2023-12-27,Bekasi,RD-0055,Jl. Yos Sudarso - Sunter
+36,-6.256629,106.895713,SEN-037,2024-01-05,Kuningan,RD-0004,Jl. Tendean - Mampang
+37,-6.220114,106.865847,SEN-038,2024-02-25,Slipi,RD-0146,Jl. Wolter Monginsidi - Kebayoran Baru
+38,-6.161325,106.978698,SEN-039,2023-11-10,Cibubur,RD-0106,Jl. Suryo - Senopati
+39,-6.114532,106.932861,SEN-040,2023-10-17,Sunter,RD-0103,Jl. Senopati - Kebayoran Baru
+40,-6.309729,106.733502,SEN-041,2023-12-19,Tangerang,RD-0075,Jl. Trunojoyo - Kebayoran
+41,-6.10176,106.932798,SEN-042,2023-12-09,Slipi,RD-0164,Jl. Kemang Raya - Bangka
+42,-6.184785,106.865592,SEN-043,2023-11-13,Cakung,RD-0117,Jl. Warung Buncit - Pejaten
+43,-6.208782,106.959365,SEN-044,2023-12-18,Kuningan,RD-0073,Jl. Kalibata - Jati Padang
+44,-6.233759,106.988614,SEN-045,2024-03-08,Cibubur,RD-0141,Jl. Pasar Minggu - Lenteng Agung
+45,-6.348705,106.903978,SEN-046,2024-01-06,Mangga Dua,RD-0063,Jl. OTT - Cipayung
+46,-6.119198,106.808586,SEN-047,2024-01-04,Cibubur,RD-0046,Jl. Raya Condet - Balekambang
+47,-6.116785,106.714863,SEN-048,2023-12-31,Depok,RD-0102,Jl. Bypass - Cibubur
+48,-6.207493,106.766529,SEN-049,2024-03-13,Sudirman,RD-0151,Jl. Alternatif Cibubur - Depok
+49,-6.287616,106.973461,SEN-050,2023-11-22,Cawang,RD-0119,Jl. Raya Bogor - Citereup
