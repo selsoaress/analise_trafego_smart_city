@@ -12,4 +12,4 @@ Framework de análise exploratória e modelagem estatística para otimização d
 
 * **Ambiente:** Marimo Notebook (reatividade estrita e isolamento de escopo).
 * **Data Science:** `pandas`, `numpy`.
-* **Visualização:** `matplotlib`, `seaborn` (Matrizes térmicas de lag, Boxplots e Histogramas de densidade).
+* **Visualização:** `matplotlib`, `seaborn` e `Streamlit` (Matrizes térmicas de lag, Boxplots e Histogramas de densidade).
